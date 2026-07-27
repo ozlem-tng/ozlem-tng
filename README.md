@@ -86,7 +86,7 @@ A GIS-based web application designed to help users discover disaster assembly ar
 
 ---
 
-## 📊 GitHub Stats
+
 
 ## 📊 GitHub Stats
 
