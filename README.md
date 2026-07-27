@@ -87,18 +87,6 @@ A GIS-based web application designed to help users discover disaster assembly ar
 ---
 
 
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ozlem-tng&show_icons=true&theme=github_dark" alt="Özlem's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozlem-tng&layout=compact&theme=github_dark" alt="Top Languages" />
-</p>
----
-
 ## 🔥 Contribution Streak
 
 <p align="center">
