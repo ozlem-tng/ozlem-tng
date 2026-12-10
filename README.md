@@ -6,11 +6,6 @@
   I build modern web applications with a focus on clean architecture,
   scalable backend systems and location-based technologies.
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ozlem-tng&label=Profile%20Views&style=flat" alt="Profile Views" />
-</p>
-
 ---
 
 ## 👩‍💻 About Me
