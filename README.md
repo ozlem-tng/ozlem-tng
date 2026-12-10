@@ -87,14 +87,6 @@ A GIS-based web application designed to help users discover disaster assembly ar
 ---
 
 
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ozlem-tng&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
 ## 🤝 Connect with Me
 
 <p align="center">
@@ -104,5 +96,5 @@ A GIS-based web application designed to help users discover disaster assembly ar
 </p>
 
 <p align="center">
-  <i>Always learning, building and improving.</i> 🚀
+  <i>Always learning, building and improving.</i> 
 </p>
